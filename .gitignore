@@ -1,0 +1,25 @@
+## [ 빌드 결과물 및 임시 파일 ]
+bin/
+obj/
+x64/
+x86/
+Debug/
+Release/
+Generated Files/
+
+## [ Visual Studio 프로젝트 설정 파일 ]
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+
+## [ 컴파일된 바이너리 및 기타 ]
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.lib
+*.exp
+*.obj
+*.pch
